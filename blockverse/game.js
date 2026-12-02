@@ -1,1 +1,3 @@
-alert("Welcome to BlockVerse Alpha!");
+function startGame() {
+    alert("Welcome to BlockVerse Alpha!");
+}
