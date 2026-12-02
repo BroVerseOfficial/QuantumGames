@@ -1,1 +1,1 @@
-console.log("BlockVerse Loaded!");
+alert("Welcome to BlockVerse Alpha!");
